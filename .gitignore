@@ -1,0 +1,5 @@
+build/
+.vscode/
+bgr.png
+mask.png
+*:Zone.Identifier
